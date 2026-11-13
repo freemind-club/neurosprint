@@ -413,15 +413,13 @@ fallback_providers:
 hermes fallback list
 ```
 
-Увидишь примерно такое (имена — **на 29.10.2026, они меняются**):
+Увидишь примерно такое (имена — **на 13.11.2026, они меняются**):
 
 ```
-  Primary:   reflection/beam-1.0-501b-a23b:free  (via nous)
+  Primary:   meituan/longcat-2.5:free  (via nous)
 
-  Fallback chain (3 entries):
+  Fallback chain (1 entry):
     1. stepfun/step-3.7-flash:free  (via nous)
-    2. ornith/ornith-1.5-122b:free  (via nous)
-    3. poolside/laguna-s-2.1:free  (via nous)
 ```
 
 - **Primary** — основная модель, она отвечает всегда.
